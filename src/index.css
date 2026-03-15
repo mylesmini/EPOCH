@@ -1,0 +1,51 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0a0e17;
+  color: #e5e7eb;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Responsive header */
+@media (max-width: 767px) {
+  .epoch-header {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 10px;
+  }
+  .epoch-header .epoch-search {
+    width: 100% !important;
+  }
+}
+
+/* Responsive controls */
+@media (max-width: 600px) {
+  .epoch-controls {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+}
+
+/* Hide scrollbar on preset row */
+.epoch-presets::-webkit-scrollbar {
+  display: none;
+}
